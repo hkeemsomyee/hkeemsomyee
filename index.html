@@ -5,7 +5,24 @@
 <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="نرحب بكم في المكتبة الرسمية المخصصة لنشر وحفظ تراث السيد العلامة عبدالله هاشم غالب السروري، لنشر علوم التوحيد الشريفة ومنظومات السيرة النبوية العطرة والمدائح النبوية الروحانية التي تلامس القلوب وتغذي الأرواح - تضم مؤلفات في التوحيد، العقيدة، الموالد النبوية، والقصائد الروحانية.">
-    
+    <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyAJKKenxIF96pVrKqty7xncgqlbWZpuPLk",
+    authDomain: "project-c59a47ee-f03d-4dab-ab0.firebaseapp.com",
+    projectId: "project-c59a47ee-f03d-4dab-ab0",
+    storageBucket: "project-c59a47ee-f03d-4dab-ab0.firebasestorage.app",
+    messagingSenderId: "92983219767",
+    appId: "1:92983219767:web:ba3e5c019fd5d5cee751b2",
+    measurementId: "G-S6P6P2P73W"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+
     <meta property="og:title" content="مكتبة طيبة المحبين وروضة المحبوبين">
     <meta property="og:description" content="المكتبة الرسمية للسيد عبدالله هاشم السروري - تضم مؤلفات في التوحيد، العقيدة، الموالد النبوية، والقصائد الروحانية.">
     <meta property="og:image" content="m8.png">
