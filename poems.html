@@ -1,117 +1,31 @@
-```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9656927828310957"
+     crossorigin="anonymous"></script>>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>قسم قصائد طيبة المحبين | ديوان المدائح النبوية</title>
     
-    <!-- SEO & Canonical -->
-    <link rel="canonical" href="https://almhben.vercel.app/poems.html" />
-    <meta name="description" content="ديوان القصائد الروحانية والمدائح النبوية للسيد عبدالله هاشم السروري في مكتبة طيبة المحبين: تصفح وحمّل قصائد المدح والتحاميد والتوسلات والتشطيرات بصيغة PDF.">
-    <meta name="keywords" content="قصائد نبوية، مدائح نبوية، طيبة المحبين، نهج البردة، توسلات، السيد عبدالله هاشم السروري، دواوين PDF">
-    <meta name="author" content="السيد عبدالله هاشم السروري">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="قسم قصائد طيبة المحبين | مكتبة طيبة المحبين">
-    <meta property="og:description" content="ديوان القصائد الروحانية والمدائح النبوية للسيد عبدالله هاشم السروري.">
-    <meta property="og:image" content="https://almhben.vercel.app/m4.png">
-    <meta property="og:url" content="https://almhben.vercel.app/poems.html">
-    <meta property="og:type" content="website">
-
-    <!-- Fonts & Icons -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-
-    <!-- AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9656927828310957" crossorigin="anonymous"></script>
+    <title>قسم القصائد - مكتبة طيبة المحبين</title>
+    <meta name="description" content="ديوان القصائد الروحانية والمدائح النبوية في مكتبة طيبة المحبين، تصفح وحمل قصائد المدح والتحاميد والتوسلات بصيغة PDF.">
+    <meta name="keywords" content="قصائد نبوية, مدائح, طيبة المحبين, نهج البردة, توسلات, كتب PDF">
 
     <style>
-        * { box-sizing: border-box; }
-        body { 
-            font-family: 'Cairo', sans-serif; 
-            background-color: #f0f9f5; 
-            color: #1b4332;
-            margin: 0; 
-            padding: 20px 15px 50px; 
-            line-height: 1.6;
-        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; }
         .container { max-width: 850px; margin: auto; }
-        .header-box { 
-            background: linear-gradient(135deg, #144d34 0%, #1e6b49 100%); 
-            color: white; 
-            padding: 35px 20px; 
-            border-radius: 20px; 
-            text-align: center; 
-            margin-bottom: 25px; 
-            box-shadow: 0 6px 18px rgba(20, 77, 52, 0.15);
-        }
-        .header-box img {
-            width: 80px;
-            height: 80px;
-            border-radius: 50%;
-            background: white;
-            padding: 8px;
-            margin-bottom: 12px;
-            object-fit: contain;
-        }
-        .header-box h1 { margin: 0 0 8px 0; font-size: 1.7rem; }
-        .header-box p { margin: 0; color: #e0f2f1; font-size: 1.05rem; }
-
-        .book-card { 
-            background: white; 
-            margin-bottom: 14px; 
-            padding: 18px 20px; 
-            border-radius: 14px; 
-            box-shadow: 0 3px 10px rgba(0,0,0,0.04); 
-            border-right: 5px solid #144d34; 
-            display: flex; 
-            justify-content: space-between; 
-            align-items: center; 
-            flex-wrap: wrap; 
-            gap: 15px;
-            transition: transform 0.2s ease;
-        }
-        .book-card:hover { transform: translateY(-2px); background-color: #fafdfb; }
+        .header-box { background-color: #144d34; color: white; padding: 30px; border-radius: 15px; text-align: center; margin-bottom: 20px; }
+        .book-card { background: white; margin-bottom: 12px; padding: 15px 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); border-right: 5px solid #144d34; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
         .book-info { flex: 1; min-width: 250px; }
-        .book-title { color: #144d34; margin: 0 0 5px 0; font-size: 1.15rem; font-weight: 700; }
-        .book-desc { color: #555; font-size: 0.92rem; margin: 0; }
-        
-        .btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
-        .btn { 
-            padding: 8px 16px; 
-            border-radius: 8px; 
-            text-decoration: none; 
-            font-weight: bold; 
-            font-size: 13px; 
-            transition: 0.3s; 
-            text-align: center; 
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-family: 'Cairo', sans-serif;
-        }
-        .read-btn { border: 1.5px solid #144d34; color: #144d34; background: white; }
+        .book-title { color: #144d34; margin: 0 0 5px 0; font-size: 18px; font-weight: bold; }
+        .book-desc { color: #666; font-size: 14px; margin: 0; }
+        .btn-group { display: flex; gap: 8px; margin-top: 10px; }
+        .btn { padding: 6px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 13px; transition: 0.3s; text-align: center; }
+        .read-btn { border: 1px solid #144d34; color: #144d34; }
         .read-btn:hover { background-color: #f0f7f4; }
-        .download-btn { background-color: #144d34; color: white !important; border: 1.5px solid #144d34; }
+        .download-btn { background-color: #144d34; color: white !important; }
         .download-btn:hover { background-color: #0d3625; }
-        
-        .back-home {
-            display: inline-block;
-            margin-top: 25px;
-            color: #144d34;
-            text-decoration: none;
-            font-weight: bold;
-            padding: 10px 25px;
-            background: white;
-            border-radius: 50px;
-            border: 1px solid #d1e7dd;
-            transition: 0.3s;
-        }
-        .back-home:hover { background: #144d34; color: white; }
+        .back-home { display: block; text-align: center; margin-top: 30px; color: #2c3e50; text-decoration: none; font-weight: bold; }
         
         @media (max-width: 600px) {
             .book-card { flex-direction: column; text-align: center; }
@@ -122,17 +36,15 @@
 <body>
 
 <div class="container">
-    <header class="header-box">
-        <img src="m4.png" alt="أيقونة قسم قصائد طيبة المحبين">
+    <div class="header-box">
+        <img src="m4.png" width="70" alt="أيقونة القسم">
         <h1>قسم قصائد طيبة المحبين</h1>
         <p>ديوان القصائد الروحانية والمدائح النبوية</p>
-    </header>
-
-    <main id="poems-list"></main>
-
-    <div style="text-align: center;">
-        <a href="index.html" class="back-home"><i class="fas fa-arrow-right"></i> العودة للمكتبة الرئيسية</a>
     </div>
+
+    <div id="poems-list"></div>
+
+    <a href="index.html" class="back-home">✖ العودة للمكتبة الرئيسية</a>
 </div>
 
 <script>
@@ -165,40 +77,25 @@
         {t:"المؤلف في سطور", d:"نبذة عن حياة السيد عبدالله هاشم السروري."}
     ];
 
+    // دالة لتنظيف النص ليصبح صالحاً كاسم ملف (إزالة الرموز التي قد تسبب مشاكل)
     function sanitizeFilename(name) {
         return name.replace(/[ﷺ()]/g, '').trim();
     }
 
-    function downloadFile(url, filename) {
-        fetch(url)
-            .then(response => { if (!response.ok) throw new Error(); return response.blob(); })
-            .then(blob => {
-                const blobUrl = window.URL.createObjectURL(blob);
-                const a = document.createElement('a');
-                a.href = blobUrl; a.download = filename;
-                document.body.appendChild(a); a.click(); a.remove();
-                window.URL.revokeObjectURL(blobUrl);
-            })
-            .catch(() => {
-                const link = document.createElement('a');
-                link.href = url; link.download = filename;
-                document.body.appendChild(link); link.click(); link.remove();
-            });
-    }
-
+    // دالة لمشاركة الرابط بعنوان القصيدة
     async function sharePoem(title, url) {
-        const fullUrl = 'https://almhben.vercel.app/' + url;
         if (navigator.share) {
             try {
                 await navigator.share({
                     title: title,
-                    text: `اقرأ قصيدة: ${title} من مكتبة طيبة المحبين`,
-                    url: fullUrl,
+                    text: `شاهد قصيدة: ${title}`,
+                    url: window.location.origin + '/' + url,
                 });
-            } catch (err) { console.log("تم إلغاء المشاركة"); }
+            } catch (err) {
+                console.log("خطأ في المشاركة:", err);
+            }
         } else {
-            navigator.clipboard.writeText(fullUrl);
-            alert("تم نسخ الرابط: " + fullUrl);
+            alert("خاصية المشاركة غير مدعومة في هذا المتصفح، يمكنك نسخ الرابط.");
         }
     }
 
@@ -206,18 +103,18 @@
     listPoems.forEach((poem, index) => {
         const fileNum = index + 1;
         const fileName = `te${fileNum}.pdf`;
-        const cleanTitle = sanitizeFilename(poem.t) + '.pdf';
+        const cleanTitle = sanitizeFilename(poem.t);
 
         container.innerHTML += `
             <div class="book-card">
                 <div class="book-info">
-                    <h2 class="book-title">${poem.t}</h2>
+                    <h3 class="book-title">${poem.t}</h3>
                     <p class="book-desc">${poem.d}</p>
                 </div>
                 <div class="btn-group">
-                    <a href="${fileName}" target="_blank" class="btn read-btn"><i class="fas fa-book-open"></i> قراءة</a>
-                    <button onclick="downloadFile('${fileName}', '${cleanTitle}')" class="btn download-btn"><i class="fas fa-download"></i> تحميل</button>
-                    <button onclick="sharePoem('${poem.t}', '${fileName}')" class="btn read-btn"><i class="fas fa-share-alt"></i> مشاركة</button>
+                    <a href="${fileName}" target="_blank" class="btn read-btn">قراءة</a>
+                    <a href="${fileName}" download="${cleanTitle}.pdf" class="btn download-btn">تحميل</a>
+                    <button onclick="sharePoem('${poem.t}', '${fileName}')" class="btn read-btn" style="cursor:pointer">مشاركة</button>
                 </div>
             </div>
         `;
@@ -226,4 +123,3 @@
 
 </body>
 </html>
-```
