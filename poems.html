@@ -1,31 +1,117 @@
+```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9656927828310957"
-     crossorigin="anonymous"></script>>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قسم قصائد طيبة المحبين | ديوان المدائح النبوية</title>
     
-    <title>قسم القصائد - مكتبة طيبة المحبين</title>
-    <meta name="description" content="ديوان القصائد الروحانية والمدائح النبوية في مكتبة طيبة المحبين، تصفح وحمل قصائد المدح والتحاميد والتوسلات بصيغة PDF.">
-    <meta name="keywords" content="قصائد نبوية, مدائح, طيبة المحبين, نهج البردة, توسلات, كتب PDF">
+    <!-- SEO & Canonical -->
+    <link rel="canonical" href="https://almhben.vercel.app/poems.html" />
+    <meta name="description" content="ديوان القصائد الروحانية والمدائح النبوية للسيد عبدالله هاشم السروري في مكتبة طيبة المحبين: تصفح وحمّل قصائد المدح والتحاميد والتوسلات والتشطيرات بصيغة PDF.">
+    <meta name="keywords" content="قصائد نبوية، مدائح نبوية، طيبة المحبين، نهج البردة، توسلات، السيد عبدالله هاشم السروري، دواوين PDF">
+    <meta name="author" content="السيد عبدالله هاشم السروري">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="قسم قصائد طيبة المحبين | مكتبة طيبة المحبين">
+    <meta property="og:description" content="ديوان القصائد الروحانية والمدائح النبوية للسيد عبدالله هاشم السروري.">
+    <meta property="og:image" content="https://almhben.vercel.app/m4.png">
+    <meta property="og:url" content="https://almhben.vercel.app/poems.html">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9656927828310957" crossorigin="anonymous"></script>
 
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; }
+        * { box-sizing: border-box; }
+        body { 
+            font-family: 'Cairo', sans-serif; 
+            background-color: #f0f9f5; 
+            color: #1b4332;
+            margin: 0; 
+            padding: 20px 15px 50px; 
+            line-height: 1.6;
+        }
         .container { max-width: 850px; margin: auto; }
-        .header-box { background-color: #144d34; color: white; padding: 30px; border-radius: 15px; text-align: center; margin-bottom: 20px; }
-        .book-card { background: white; margin-bottom: 12px; padding: 15px 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); border-right: 5px solid #144d34; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+        .header-box { 
+            background: linear-gradient(135deg, #144d34 0%, #1e6b49 100%); 
+            color: white; 
+            padding: 35px 20px; 
+            border-radius: 20px; 
+            text-align: center; 
+            margin-bottom: 25px; 
+            box-shadow: 0 6px 18px rgba(20, 77, 52, 0.15);
+        }
+        .header-box img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: white;
+            padding: 8px;
+            margin-bottom: 12px;
+            object-fit: contain;
+        }
+        .header-box h1 { margin: 0 0 8px 0; font-size: 1.7rem; }
+        .header-box p { margin: 0; color: #e0f2f1; font-size: 1.05rem; }
+
+        .book-card { 
+            background: white; 
+            margin-bottom: 14px; 
+            padding: 18px 20px; 
+            border-radius: 14px; 
+            box-shadow: 0 3px 10px rgba(0,0,0,0.04); 
+            border-right: 5px solid #144d34; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            flex-wrap: wrap; 
+            gap: 15px;
+            transition: transform 0.2s ease;
+        }
+        .book-card:hover { transform: translateY(-2px); background-color: #fafdfb; }
         .book-info { flex: 1; min-width: 250px; }
-        .book-title { color: #144d34; margin: 0 0 5px 0; font-size: 18px; font-weight: bold; }
-        .book-desc { color: #666; font-size: 14px; margin: 0; }
-        .btn-group { display: flex; gap: 8px; margin-top: 10px; }
-        .btn { padding: 6px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 13px; transition: 0.3s; text-align: center; }
-        .read-btn { border: 1px solid #144d34; color: #144d34; }
+        .book-title { color: #144d34; margin: 0 0 5px 0; font-size: 1.15rem; font-weight: 700; }
+        .book-desc { color: #555; font-size: 0.92rem; margin: 0; }
+        
+        .btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
+        .btn { 
+            padding: 8px 16px; 
+            border-radius: 8px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            font-size: 13px; 
+            transition: 0.3s; 
+            text-align: center; 
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: 'Cairo', sans-serif;
+        }
+        .read-btn { border: 1.5px solid #144d34; color: #144d34; background: white; }
         .read-btn:hover { background-color: #f0f7f4; }
-        .download-btn { background-color: #144d34; color: white !important; }
+        .download-btn { background-color: #144d34; color: white !important; border: 1.5px solid #144d34; }
         .download-btn:hover { background-color: #0d3625; }
-        .back-home { display: block; text-align: center; margin-top: 30px; color: #2c3e50; text-decoration: none; font-weight: bold; }
+        
+        .back-home {
+            display: inline-block;
+            margin-top: 25px;
+            color: #144d34;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 25px;
+            background: white;
+            border-radius: 50px;
+            border: 1px solid #d1e7dd;
+            transition: 0.3s;
+        }
+        .back-home:hover { background: #144d34; color: white; }
         
         @media (max-width: 600px) {
             .book-card { flex-direction: column; text-align: center; }
@@ -36,90 +122,54 @@
 <body>
 
 <div class="container">
-    <div class="header-box">
-        <img src="m4.png" width="70" alt="أيقونة القسم">
+    <header class="header-box">
+        <img src="m4.png" alt="أيقونة قسم قصائد طيبة المحبين">
         <h1>قسم قصائد طيبة المحبين</h1>
         <p>ديوان القصائد الروحانية والمدائح النبوية</p>
+    </header>
+
+    <main id="poems-list"></main>
+
+    <div style="text-align: center;">
+        <a href="index.html" class="back-home"><i class="fas fa-arrow-right"></i> العودة للمكتبة الرئيسية</a>
     </div>
-
-    <div id="poems-list"></div>
-
-    <a href="index.html" class="back-home">✖ العودة للمكتبة الرئيسية</a>
 </div>
 
 <script>
     const listPoems = [
-        {t:"قسم تحاميد", d:"باب تحاميد وجلالات وتصليات على سيد السادات محمد ﷺ"},
-        {t:"قسم جلالات", d:"باب تحاميد وجلالات وتصليات على سيد السادات محمد ﷺ"},
-        {t:"قسم تصليات", d:"باب تحاميد وجلالات وتصليات على سيد السادات محمد ﷺ"},
-        {t:"قسم قصائد ذكرى المولد النبوي", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ"},
-        {t:"قسم الإِبْهاج في قصة الإسراء والمعراج", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ"},
-        {t:"العمدَةُ على نَهْجِ البُردة", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ"},
-        {t:"الرَّندَةُ على نَهْجِ البُردة", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ"},
-        {t:"الزُبْدَةُ على نَهْجِ البُردة", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ"},
-        {t:"القصيدة المحمدية", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ"},
-        {t:"الرمزية على نهج الهمزية", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ"},
-        {t:"(( قصيدة ))", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ"},
-        {t:"حَقِيقَةُ الْحَقَائِق وَرَقِيقَةُ الرَّقَائِق", d:"لِكُلِّ عَارِفٍ لَبِيْبٍ ذَائِقْ."},
-        {t:"الْقَصِيدَةُ الْغَزَلِيَّةُ فِي الْحَقِيقَةِ الْأَزَلِيَّةِ", d:"بُابُ المَدَائِحُ النَّبَويةِ."},
-        {t:"(( وَاللَّـهِ مَا عَرَفَ النَّبِيَّ سِواه ))", d:"قسم في فضائل وشمائل سيد الأواخر والأوائل ﷺ"},
-        {t:"الوسيلة الحسناء بأسماء الله الحسنى", d:"قسم توسل ودعاء"},
-        {t:"التوسل الأسناء بأسماء الله الحسنى", d:"قسم توسل ودعاء"},
-        {t:"التوسل المزان بسور القرآن", d:"قسم توسل ودعاء"},
-        {t:"النظم الأغر في ذكر أسماء السور", d:"قسم توسل ودعاء"},
-        {t:"دُرَّةُ الدُّرَرِ وَغُرَّةُ الغُرَرْ", d:"قسم توسل ودعاء"},
-        {t:"يَا مُجَلِّيْ الْقَمَرْ بِالنُّورْ", d:"قسم مدح"},
-        {t:"العدة في كشف الشدة", d:"قسم توسل ودعاء"},
-        {t:"ريحانة القلب المهدي في تخميس لامية ابن الوردي", d:"تخميس لامية ابن الوردي."},
-        {t:"أنْفَاسٌ هَاشِمِيَّةْ فِي وَصْفِ المَدِينَةِ", d:"قسم وعظ وحكم."},
-        {t:"حِلْيَةُ الخَدَمِ فِي الحَمْدِللَّهِ الأتَمْ", d:"قسم الحمد"},
-        {t:"أسْنَى المَطْلَبْ بِاستِغْفَارِ شهرِ رجبْ", d:"قسم الإستغفار"},
-        {t:"المؤلف في سطور", d:"نبذة عن حياة السيد عبدالله هاشم السروري."}
+        {t:"قسم تحاميد", d:"باب تحاميد وجلالات وتصليات على سيد السادات محمد ﷺ", file: "te1.pdf"},
+        {t:"قسم جلالات", d:"باب تحاميد وجلالات وتصليات على سيد السادات محمد ﷺ", file: "te2.pdf"},
+        {t:"قسم تصليات", d:"باب تحاميد وجلالات وتصليات على سيد السادات محمد ﷺ", file: "te3.pdf"},
+        {t:"قسم قصائد ذكرى المولد النبوي", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ", file: "te4.pdf"},
+        {t:"قسم الإِبْهاج في قصة الإسراء والمعراج", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ", file: "te5.pdf"},
+        {t:"العمدَةُ على نَهْجِ البُردة", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ", file: "te6.pdf"},
+        {t:"الرَّندَةُ على نَهْجِ البُردة", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ", file: "te7.pdf"},
+        {t:"الزُبْدَةُ على نَهْجِ البُردة", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ", file: "te8.pdf"},
+        {t:"القصيدة المحمدية", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ", file: "te9.pdf"},
+        {t:"الرمزية على نهج الهمزية", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ", file: "te10.pdf"},
+        {t:"(( قصيدة ))", d:"بُابُ المَدَائِحُ النَّبَويةِ لِخَيْرِ البَرِيَّةِ مُحمَّدٌ ﷺ", file: "te11.pdf"},
+        {t:"حَقِيقَةُ الْحَقَائِق وَرَقِيقَةُ الرَّقَائِق", d:"لِكُلِّ عَارِفٍ لَبِيْبٍ ذَائِقْ.", file: "te12.pdf"},
+        {t:"الْقَصِيدَةُ الْغَزَلِيَّةُ فِي الْحَقِيقَةِ الْأَزَلِيَّةِ", d:"بُابُ المَدَائِحُ النَّبَويةِ.", file: "te13.pdf"},
+        {t:"(( وَاللَّـهِ مَا عَرَفَ النَّبِيَّ سِواه ))", d:"قسم في فضائل وشمائل سيد الأواخر والأوائل ﷺ", file: "te14.pdf"},
+        {t:"الوسيلة الحسناء بأسماء الله الحسنى", d:"قسم توسل ودعاء", file: "te15.pdf"},
+        {t:"التوسل الأسناء بأسماء الله الحسنى", d:"قسم توسل ودعاء", file: "te16.pdf"},
+        {t:"التوسل المزان بسور القرآن", d:"قسم توسل ودعاء", file: "te17.pdf"},
+        {t:"دُرَّةُ الدُّرَرِ وَغُرَّةُ الغُرَرْ", d:"قسم توسل ودعاء", file: "te18.pdf"},
+        {t:"يَا مُجَلِّيْ الْقَمَرْ بِالنُّورْ", d:"قسم مدح", file: "te19.pdf"},
+        {t:"العدة في كشف الشدة", d:"قسم توسل ودعاء", file: "te20.pdf"},
+        {t:"ريحانة القلب المهدي في تخميس لامية ابن الوردي", d:"تخميس لامية ابن الوردي.", file: "te21.pdf"},
+        {t:"أنْفَاسٌ هَاشِمِيَّةْ فِي وَصْفِ المَدِينَةِ", d:"قسم وعظ وحكم.", file: "te22.pdf"},
+        {t:"حِلْيَةُ الخَدَمِ فِي الحَمْدِللَّهِ الأتَمْ", d:"قسم الحمد", file: "te23.pdf"},
+        {t:"النظم الأغر في ذكر أسماء السور", d:"قسم الحمد وتوسل ودعاء", file: "te24.pdf"},
+        {t:"أسْنَى المَطْلَبْ بِاستِغْفَارِ شهرِ رجبْ", d:"قسم الإستغفار", file: "te25.pdf"},
+        {t:"الدُّرُّ المُنَظَّمْ فِيمَا يَخْتَصُّ بِهِ الإسْمُ الأعْظَمْ", d:"قسم التوحيد والاسم الأعظم", file: "te26.pdf"},
+        {t:"طَائِرَةُ السُّبَّاقِ وَبَاخِرَةُ اللُّحَّاقِ", d:"في حضرة الإطلاق وقدوة السلف والأخلاق", file: "te27.pdf"},
+        {t:"المؤلف في سطور", d:"نبذة عن حياة السيد عبدالله هاشم السروري.", file: "te28.pdf"}
     ];
-
-    // دالة لتنظيف النص ليصبح صالحاً كاسم ملف (إزالة الرموز التي قد تسبب مشاكل)
-    function sanitizeFilename(name) {
-        return name.replace(/[ﷺ()]/g, '').trim();
-    }
-
-    // دالة لمشاركة الرابط بعنوان القصيدة
-    async function sharePoem(title, url) {
-        if (navigator.share) {
-            try {
-                await navigator.share({
-                    title: title,
-                    text: `شاهد قصيدة: ${title}`,
-                    url: window.location.origin + '/' + url,
-                });
-            } catch (err) {
-                console.log("خطأ في المشاركة:", err);
-            }
-        } else {
-            alert("خاصية المشاركة غير مدعومة في هذا المتصفح، يمكنك نسخ الرابط.");
-        }
-    }
-
+// ... existing code ... -->
     const container = document.getElementById('poems-list');
-    listPoems.forEach((poem, index) => {
-        const fileNum = index + 1;
-        const fileName = `te${fileNum}.pdf`;
-        const cleanTitle = sanitizeFilename(poem.t);
-
-        container.innerHTML += `
-            <div class="book-card">
-                <div class="book-info">
-                    <h3 class="book-title">${poem.t}</h3>
-                    <p class="book-desc">${poem.d}</p>
-                </div>
-                <div class="btn-group">
-                    <a href="${fileName}" target="_blank" class="btn read-btn">قراءة</a>
-                    <a href="${fileName}" download="${cleanTitle}.pdf" class="btn download-btn">تحميل</a>
-                    <button onclick="sharePoem('${poem.t}', '${fileName}')" class="btn read-btn" style="cursor:pointer">مشاركة</button>
-                </div>
-            </div>
-        `;
-    });
-</script>
-
-</body>
-</html>
+    listPoems.forEach((poem) => {
+        const fileName = poem.file;
+        const cleanTitle = sanitizeFilename(poem.t) + '.pdf';
+// ... existing code ... -->
+```
